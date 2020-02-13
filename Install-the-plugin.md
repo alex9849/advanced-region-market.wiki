@@ -1,6 +1,6 @@
 **How to install the plugin?:**
 
-1. Download Advanced Region Market from SpigotMC.org ([[*click*](https://www.spigotmc.org/resources/advanced-region-market.58732/)])
+1. Download Advanced Region Market from SpigotMC.org ([*click*](https://www.spigotmc.org/resources/advanced-region-market.58732/))
 2. Copy the file advancedregionmarket.jar into your plugins folder of your minecraft server
 3. If you want to use the autoreset or takeover function and have a bungeecord server I highly suggest to copy the armproxy.jar into the plugins folder of your bungeecord server. You find the ARMProxy.jar here: ([*click*](https://dev.bukkit.org/projects/advancedregionmarket/files/2582746))
 4. restart your minecraft (and bungeecord if armproxy installed) server.
