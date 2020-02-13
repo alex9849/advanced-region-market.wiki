@@ -46,4 +46,4 @@ You need to have the following plugins installed on your Server:
 
 **How to install:**
 
-[--> Go to article -->](https://gitlab.com/alex9849/advanced-region-market/wikis/Install-the-plugin)
+[Go to article -->](https://github.com/alex9849/advanced-region-market/wiki/config.yml)
