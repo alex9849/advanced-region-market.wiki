@@ -597,7 +597,7 @@ Permission(s):
 
 **/arm contractpreset ...**
 
-[More information](https://gitlab.com/alex9849/advanced-region-market/wikis/Presets)
+[More information](https://github.com/alex9849/advanced-region-market/wiki/Presets)
 
 ***
 **Other**
