@@ -10,7 +10,7 @@ The fastest way to create some regions that should have the same settings is to 
 ### Step 1:
 Define your regions with WorldGuard.
 ### Step 2:
-Load or create a [Preset]([*click*](https://github.com/alex9849/advanced-region-market/wiki/Presets)).
+Load or create a [Preset]([click](https://github.com/alex9849/advanced-region-market/wiki/Presets)).
 ### Step 3:
 Activate the Sign-Linking-Mode. Use /arm signlinkmode <sellregion/rentregion/contractregion>
 ### Step 4:
