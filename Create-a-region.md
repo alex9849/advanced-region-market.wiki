@@ -10,7 +10,7 @@ The fastest way to create some regions that should have the same settings is to 
 ### Step 1:
 Define your regions with WorldGuard.
 ### Step 2:
-Load or create a [Preset](https://gitlab.com/alex9849/advanced-region-market/wikis/Presets).
+Load or create a [Preset]([*click*](https://github.com/alex9849/advanced-region-market/wiki/Presets)).
 ### Step 3:
 Activate the Sign-Linking-Mode. Use /arm signlinkmode <sellregion/rentregion/contractregion>
 ### Step 4:
@@ -34,7 +34,7 @@ That's how you create them:
 Create a region with WorldGuard
 
 ### Step 2 _(optional)_:
-_(Optional!)_ [Load a sellpreset or create one](https://gitlab.com/alex9849/advanced-region-market/wikis/Presets)
+_(Optional!)_ [Load a sellpreset or create one]([*click*](https://github.com/alex9849/advanced-region-market/wiki/Presets))
 
 ### Step 3:
 Place a sign OUTSIDE THE REGION! (Players can't remove them)
@@ -67,7 +67,7 @@ That's how you create them:
 Create a region with WorldGuard
 
 ### Step 2 _(optional)_:
-_(Optional!)_ [Load a rentpreset or create one](https://gitlab.com/alex9849/advanced-region-market/wikis/Presets)
+_(Optional!)_ [Load a rentpreset or create one]([*click*](https://github.com/alex9849/advanced-region-market/wiki/Presets))
 
 ### Step 3:
 Place a sign OUTSIDE THE REGION! (Players can't remove them)
@@ -100,7 +100,7 @@ That's how you create them:
 Create a region with WorldGuard
 
 ### Step 2 _(optional)_:
-_(Optional!)_ [Load a contractpreset or create one](https://gitlab.com/alex9849/advanced-region-market/wikis/Presets)
+_(Optional!)_ [Load a contractpreset or create one]([*click*](https://github.com/alex9849/advanced-region-market/wiki/Presets))
 
 ### Step 3:
 Place a sign OUTSIDE THE REGION! (Players can't remove them)
