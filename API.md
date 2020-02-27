@@ -3,22 +3,21 @@
 At first, you have to add Advanced-Region-Market as a dependency to your project. If you use maven you have to add the Advanced-Region-Market repository:  
 ```mxml
 <repositories>
-        <repository>
-            <id>advanced-region-market</id>
-            <url>https://gitlab.com/api/v4/projects/10068588/packages/maven/</url>
-        </repository>
+	<repository>
+	    <id>jitpack.io</id>
+	    <url>https://jitpack.io</url>
+	</repository>
 </repositories>
 ```  
 
 Afterwards, you have to add Advanced-Region-Market as a dependency to your project:  
 ```mxml
 <dependencies>
-    <dependency>
-        <groupId>net.alex9849</groupId>
-        <artifactId>advancedregionmarket</artifactId>
-        <version>1.8.4</version>
-        <scope>provided</scope>
-    </dependency>
+	<dependency>
+	    <groupId>com.github.alex9849</groupId>
+	    <artifactId>advanced-region-market</artifactId>
+	    <version>Tag</version>
+	</dependency>
 </dependencies>
 ```  
 You can use every released version beginning at 1.8.4
