@@ -20,7 +20,7 @@ Afterwards, you have to add Advanced-Region-Market as a dependency to your proje
 	</dependency>
 </dependencies>
 ```  
-You can use every released version beginning at 1.8.4
+You can use every released version beginning at 2.1.5
   
 **API**  
 You can program your own plugins that make use of AdvancedRegionMarket by using its API.
