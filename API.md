@@ -16,7 +16,7 @@ Afterwards, you have to add Advanced-Region-Market as a dependency to your proje
 	<dependency>
 	    <groupId>com.github.alex9849</groupId>
 	    <artifactId>advanced-region-market</artifactId>
-	    <version>Tag</version>
+	    <version>2.1.5</version>
 	</dependency>
 </dependencies>
 ```  
