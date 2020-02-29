@@ -198,7 +198,15 @@ Removes all owners and members from a region and restores it.
 
 Permission(s):
 * `arm.admin.resetregion` _(allows to reset all regions)_
-* `arm.member.sellregion` _(allows owners from a region to sell their region back to the server and get some money back (configure in config.yml))_
+
+***
+**/arm sellback**
+**/arm sellback [REGION]**
+
+Allows owners from a region to sell their region back to the server and get some money back. (Payback-percentage can be configured via regionkind)
+
+Permission(s):
+* `arm.member.sellback`
 
 ***
 **/arm restore [REGION]**
