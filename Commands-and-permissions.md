@@ -280,6 +280,79 @@ Permission(s):
 * `arm.member.offer.answer`
 
 ***
+**/arm regionkindgroup create [REGIONKINDGROUP]**
+
+Creates a regionkindgroup
+
+Permission(s):
+* `arm.admin.regionkindgroup.create` 
+
+***
+**/arm regionkindgroup delete [REGIONKINDGROUP]**
+
+Deletes a regionkindgroup
+
+Permission(s):
+* `arm.admin.regionkindgroup.delete` 
+
+***
+**/arm regionkindgroup info [REGIONKINDGROUP]**
+
+Displays information about a regionkindgroup
+
+Permission(s):
+* `arm.admin.regionkindgroup.info` 
+
+***
+**/arm regionkindgroup info**
+
+Lists all regionkindgroups
+
+Permission(s):
+* `arm.admin.regionkindgroup.list` 
+
+***
+**/arm regionkindgroup addregionkind [REGIONKINDGROUP] [REGIONKIND]**
+
+Adds a regionkind to a regionkindgroup
+
+Permission(s):
+* `arm.admin.regionkindgroup.addregionkind` 
+
+***
+**/arm regionkindgroup removeregionkind [REGIONKINDGROUP] [REGIONKIND]**
+
+Adds a regionkind to a regionkindgroup
+
+Permission(s):
+* `arm.admin.regionkindgroup.removeregionkind` 
+
+***
+**arm regionkindgroup setdisplayinlimits [REGIONKINDGROUP] [true/false]**
+
+Changes if the regionkind should be shown in `/arm limit`
+
+Permission(s):
+* `arm.admin.regionkindgroup.setdisplayinlimits` 
+
+***
+**/arm regionkindgroup setdisplayname [REGIONKINDGROUP] [Displayname]**
+
+Changes the displayname of a regionkindgroup
+
+Permission(s):
+* `arm.admin.regionkindgroup.setdisplayname`
+
+***
+**/arm setlandlord [REGION] [PLAYER / Server]**
+**/arm setlandlord rk:[REGIONKIND] [PLAYER / Server]**
+
+Sets or removes the landlord of or region/regionkind. (The landlord gets the money generated with the region)
+
+Permission(s):
+* `arm.admin.setlandlord` 
+
+***
 **/arm setprice <price> <extendTime> <maxRentTime>**
 **/arm setprice <autoprice>**
 
