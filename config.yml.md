@@ -53,21 +53,36 @@ Regions that have inactivityExpiration enabled will be reset if the owner of the
     Limits:
       examplegroup1:
         total: 2
-        Default: -1
-        starter: 1
-        small: 1
-        medium: 0
-        large: 0
-        shop: 1
+        regionkinds:
+          Default: -1
+          starter: 1
+          small: 3
+          medium: 5
+          large: 0
+          shop: 1
+        regionkindgroups:
+          citybuild-plot: 4
       examplegroup2:
         total: 10
-        Default: -1
-        starter: 1
-        small: 2
-        medium: 1
-        large: 1
-        shop: 1
-Limits can be assigned to players by giving them the permission `arm.limit.LIMITGROUP` you can set limits by writing a regionkind and the limit behind it. Not existing regionkinds will be ignored. If you want to limit regions without a kind use 'Default'. If you want to limit the total amount of regions a player can own write total. With '-1' you can set the limit to unlimited If a player has more than one limit group ARM will compare the groups and give him the best limits from his groups. By default, all player have no limit. The permission `arm.admin.bypasslimit` will set the limit to unlimited too.
+        regionkinds:
+          Default: -1
+          starter: 1
+          small: 2
+          medium: 1
+          large: 1
+          shop: 1
+        regionkindgroups: {}
+      examplegroup3:
+        total: -1
+        regionkinds:
+          Default: -1
+          starter: 1
+          small: 2
+          medium: 2
+          large: 2
+          shop: 2
+        regionkindgroups: {}
+Limits can be assigned to players by giving them the permission `arm.limit.LIMITGROUP` you can set limits by writing a regionkind and the limit behind it. Not existing regionkinds will be ignored. If you want to limit regions without a regionkind use 'Default'. If you want to limit the total amount of regions a player can own write total. With '-1' you can set the limit to unlimited. If a player belongs to more than one limit-group, ARM will merge his groups and give the player the best limits out of all the groups he belongs to. By default, all player have no limit. The permission `arm.admin.bypasslimit` will remove all limitations a player could have.
 
 ***
 **RegionKinds**  
