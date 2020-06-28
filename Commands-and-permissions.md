@@ -224,7 +224,9 @@ Permission(s):
 Will open the regionfinder GUI.
 
 Permission(s):
-* `arm.member.regionfinder`
+* `arm.member.regionfinder` _(allows to open the regionfinder)_
+* `arm.member.regionfinder.tptoregion` _(allows to teleport to the region)_
+* `arm.member.regionfinder.tptosign` _(allows to teleport to the buy-sign)_
 
 ***
 **/arm listregionkinds** (1.7.3 and below only!)
