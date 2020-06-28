@@ -222,7 +222,7 @@ Permission(s):
 **/arm regionfinder**
 
 Will open the regionfinder GUI.
-The regionfinder will only display a regionkind if the user has permission to buy it. That means he will need the permission `arm.buykind.REGIONKIND` for every regionkind he should be able to buy. (deactivated by default)
+
 Permission(s):
 * `arm.member.regionfinder`
 
@@ -693,7 +693,6 @@ Permission(s):
 * `arm.buy.sellregion` _(allows to buy sellregions (only versions under 1.6))_
 * `arm.buy.rentregion` _(allows to buy rentregions (only versions under 1.6))_
 * `arm.buy.contractregion` _(allows to buy contractregions(only versions under 1.6))_
-* `arm.buykind.REGIONKIND` _(allows a user to search and buy regions with a specific regionkind)_
 * `arm.limit.LIMITGROUP` _(assigns the owner to a specific limitgroup)_
 * `arm.admin.bypassteleportercooldown` _(bypasses the countdown that may be started if a player tries to teleport himself to a region)_
 * `arm.inactivityexpiration.INACTIVITYEXPIRATIONGROUP` _to assign an InactivityExpirationGroup to a player_
