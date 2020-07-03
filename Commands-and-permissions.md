@@ -37,6 +37,16 @@ Permission(s):
 * `arm.admin.terminatecontract`
 
 ***
+**/arm add [WG-REGION]**
+
+Adds a WorldGuard-Region to AdvancedRegionMarket
+
+Permission(s):
+* `arm.admin.create.sellregion` _(Sellregions)_
+* `arm.admin.create.rentregion` _(RentRegions)_
+* `arm.admin.create.contractregion` _(Contractregions)_
+
+***
 **/arm delete [REGION]**
 
 Will remove a region and also linked signs of it. This will only unregister the region from ARM! It won't delete the region from WorldGuard and it won't reset the built blocks on it!
@@ -673,6 +683,15 @@ Lists all backups of a region
 
 Permission(s):
 * `arm.admin.listbackups`
+
+***
+**/arm applypreset REGION [rentpreset/sellpreset/contractpreset]**  
+**/arm applypreset rk:REGIONKIND [rentpreset/sellpreset/contractpreset]**  
+
+Applys the current preset to a region or all regions that have a specific regionkind.
+
+Permission(s):
+* `arm.admin.preset.apply`
 
 ***
 **/arm sellpreset ...**
