@@ -128,6 +128,19 @@ Permission(s):
 * `arm.admin.buildeverywhere` _(allows to break blocks even if it's a hotel region and you didn't place the block)_
 
 ***
+**/arm setprotectionofcontinuance [REGION] [true/false]**  
+**/arm setprotectionofcontinuance rk:[REGIONKIND] [true/false]**
+
+Will enable or disable the protection of continuance for specific regions.
+The protection of continuance prevens admins and players from restoring or resetting regions.
+Also the server won't restore these regions if they expire or get restored because of inactive players.
+Regions with active protection of continuance won't be for sale again.
+
+Permission(s):
+* `arm.admin.setprotectionofcontinuance` _(allows to decide if a region is under protection of continuance or not)_
+* `arm.member.restoreprotectionofcontinuance` _(allows members to restore their own regions even if the protection continuance is enabled)_
+
+***
 **/arm setowner [REGION] [PLAYER]**
 
 Will make a Player to the owner of a region and set it to sold
