@@ -58,8 +58,8 @@ You can use the following variables in your messages. They will be replaced if t
 
 | Variable | Will be replaced with |
 |----------|-----------------------|
-| %maxrenttime-short% | The maximum amount of time the region can be paid in advance. Formatted as a short countdown like '2d:5h:51m:10s'. | 
-| %maxrenttime-writtenout% | The maximum amount of time the region can be paid in advance. Formatted as a text. Example: '1 day, 5 hours and 10 minutes' | 
+| %maxextendtime-short% | The maximum amount of time the region can be paid in advance. Formatted as a short countdown like '2d:5h:51m:10s'. | 
+| %maxextendtime-writtenout% | The maximum amount of time the region can be paid in advance. Formatted as a text. Example: '1 day, 5 hours and 10 minutes' | 
 
 **Region-Variables (only Contract-Regions):**  
 
