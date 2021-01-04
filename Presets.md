@@ -5,7 +5,7 @@ You can create presets for sellregions, rentregions and contractregions.
 Depending on which preset-type you've created you can change the following options:
 * price
 * extendTime
-* maxRentTime
+* maxExtendTime
 * regionkind
 * autoReset
 * hotel
@@ -138,14 +138,14 @@ Permission(s):
 * `arm.admin.preset.setregionkind`
 
 ***
-**/arm [PRESET] maxrenttime [TIME]** (only applicable on rentpresets)
+**/arm [PRESET] maxextendtime [TIME]** (only applicable on rentpresets)
 
 Sets the maximum rent time (or rater maximum extend time) to a specific time.
 
 **[TIME]** needs to be in the following syntax: A number followed by "d" for days, "h" for hours, "m" for minutes or "s" for seconds (Example 60d or 35h)
 
 Permission(s):
-* `arm.admin.preset.setmaxrenttime`
+* `arm.admin.preset.setmaxextendtime`
 
 ***
 **/arm [PRESET] extendtime [TIME]** (only applicable on rentpresets and contractpresets)
@@ -179,7 +179,7 @@ You can also add variables to the command, that will be replaced when the comman
 * %world% -- The world of the region
 * %price% -- The price of the region
 * %extendtime% -- The extendtime of the region (rentregion)
-* %maxrenttime% -- The maximum renttime of the region
+* %maxextendtime% -- The maximum extendtime of the region
 
 Example: `/arm sellpreset addcommand say %regionid% has been created`
 
