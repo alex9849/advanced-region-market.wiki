@@ -378,7 +378,7 @@ Permission(s):
 * `arm.admin.setlandlord` 
 
 ***
-**/arm setprice <price> <extendTime> <maxRentTime>**
+**/arm setprice <price> <extendTime> <maxExtendTime>**
 **/arm setprice <autoprice>**
 
 Changes the price of a region
