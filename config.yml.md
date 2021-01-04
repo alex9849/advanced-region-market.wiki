@@ -6,24 +6,24 @@ The config.yml contains all general settings of AdvancedRegionMarket
       example1:
         price: 200.0
         extendTime: 2d
-        maxRentTime: 7d
+        maxExtendTime: 7d
         autoPriceCalculation: static
       example2:
         price: 2.0
         extendTime: 12h
-        maxRentTime: 2d
+        maxExtendTime: 2d
         autoPriceCalculation: per_m2
       example3:
         price: 0.05
         extendTime: 7d
-        maxRentTime: 30d
+        maxExtendTime: 30d
         autoPriceCalculation: per_m3
 If you are creating a sell-region you can write this (in this case example1, example2 or example3) instead of the price in the last line of a sell-sign and ARM will calculate the price by the settings of the autoprice. There are 3 `autoPriceCalculation`-settings:  
 `static` The price will is static.  
 `per_m2` The price will be multiplied with the number of square meters inside the region  
 `per_m3` The price will be multiplied with the number of blocks inside the region  
 
-You also have to set a `maxRentTime` and a `extendTime` for every autoprice. These settings will only be applied on contract and rentregions. A region will not save the calculated price. It will save the autoprice. That means, if you want to change the price for all regions that have been created with the same autoprice, you can just adjust the price in the config. If ARM can't find the autoprice of a region, it will use the default autoprice.
+You also have to set a `maxExtendTime` and a `extendTime` for every autoprice. These settings will only be applied on contract and rentregions. A region will not save the calculated price. It will save the autoprice. That means, if you want to change the price for all regions that have been created with the same autoprice, you can just adjust the price in the config. If ARM can't find the autoprice of a region, it will use the default autoprice.
 
 ***
 **Autoreset and takeover:**
