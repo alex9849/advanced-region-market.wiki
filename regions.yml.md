@@ -46,7 +46,7 @@ In addition to all variables that are used by SellRegions RentRegions also use t
 | Variable | Meaning |
 | ------ | ------ |
 | payedTill | Saves the date which the region was paid to |
-| maxRentTime | The max. time the region can be rented at once | 
+| maxExtendTime | The max. time the region can be rented at once | 
 | rentExtendPerClick | The time the region should be extended if a players extends the region |  
 
 **ContractRegions**  
