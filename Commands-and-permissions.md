@@ -83,9 +83,9 @@ Permission(s):
 * `arm.admin.setwarp`
 
 ***
-**/arm settplocation**
-**/arm settplocation delete**
-**/arm settplocation [REGION]**
+**/arm settplocation**  
+**/arm settplocation delete**  
+**/arm settplocation [REGION]**  
 **/arm settplocation [REGION] delete**
 
 Sets the point where players will be teleported to if they teleport to a region.
