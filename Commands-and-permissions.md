@@ -75,10 +75,26 @@ Permission(s):
 ***
 **/arm setwarp [REGION]**
 
-Sets the point where players will be teleported to if they teleport to a region
+Sets the point where players will be teleported to if they teleport to a region.
+This command has been designed to work as admin-command. 
+Teleportation-Point will not be deleted on region restore or unsell!
 
 Permission(s):
 * `arm.admin.setwarp`
+
+***
+**/arm settplocation**
+**/arm settplocation delete**
+**/arm settplocation [REGION]**
+**/arm settplocation [REGION] delete**
+
+Sets the point where players will be teleported to if they teleport to a region.
+This command has been designed to work as a user-command. The teleporting-location can only be set
+inside the region. Teleporting-location will be deleted on region restore/unsell
+
+Permission(s):
+* `arm.member.settplocation`
+* `arm.admin.settplocation`
 
 ***
 **/arm limit**
