@@ -87,17 +87,17 @@ The PlaceholderAPI-Expansion can be downloaded [here](https://api.extendedclip.c
 | %arm_regionplaceholder_<regionworld>_<regionId>_<internal region placeholder>% | %arm_regionplaceholder_world_example1_dimensions% | Shows the placeholder value of the corresponding [internal placeholder](#region-placeholders-plugin-internal)  | 
 | %arm_regionplaceholder_<regionId>_<internal region placeholder>% | %arm_regionplaceholder_example1_dimensions% | Shows the placeholder value of the corresponding [internal placeholder](#region-placeholders-plugin-internal)  | 
 | %arm_regionplaceholder_<internal region placeholder>% | %arm_regionplaceholder_dimensions% | Shows the placeholder value of the corresponding [internal placeholder](#region-placeholders-plugin-internal). Uses the region that the player is standing in | 
-| %arm_ownedregions_<playerName>% | | Shows all regions owned by a player | 
-| %arm_ownedregions% | | Shows all regions owned by the current player | 
-| %arm_memberregions_<playerName>% | | Shows all regions where <player> is a member | 
-| %arm_memberregions% | | Shows all regions where the current player is a member | 
-| %arm_accessregions_<playerName>% | | Shows all regions where <player> is a member or a owner | 
-| %arm_accessregions% | | Shows all regions where the current player is a member or a owner | 
-| %arm_limit_max_<regionKind or regionkindGroup or "total">% | | Shows the maximum number of region the current player can own of a specific regionkind | 
-| %arm_limit_used_<regionKind or regionkindGroup or "total">% | | Shows the used number of regions that the player owns | 
-| %arm_regioncount_all% | | Shows the number of existing regions | 
-| %arm_regioncount_free% | | Shows the number of existing free regions | 
-| %arm_regioncount_sold% | | Shows the number of regions that are currently sold/rented | 
-| %arm_regioncount_all_<regionkind or regionkindGroup>% | | Shows the number of existing regions, that be long to a regionkind or regionkindgroup | 
-| %arm_regioncount_free_<regionkind or regionkindGroup>% | | Shows the number of existing free regions Shows the number of regions that are currently sold/rented | 
-| %arm_regioncount_sold_<regionkind or regionkindGroup>% | | Shows the number of regions that are currently sold/rented Shows the number of regions that are currently sold/rented | 
+| %arm_ownedregions_<playerName>% |  | Shows all regions owned by a player | 
+| %arm_ownedregions% |  | Shows all regions owned by the current player | 
+| %arm_memberregions_<playerName>% |  | Shows all regions where <player> is a member | 
+| %arm_memberregions% |  | Shows all regions where the current player is a member | 
+| %arm_accessregions_<playerName>% |  | Shows all regions where <player> is a member or a owner | 
+| %arm_accessregions% |  | Shows all regions where the current player is a member or a owner | 
+| %arm_limit_max_<regionKind or regionkindGroup or "total">% |  | Shows the maximum number of region the current player can own of a specific regionkind | 
+| %arm_limit_used_<regionKind or regionkindGroup or "total">% |  | Shows the used number of regions that the player owns | 
+| %arm_regioncount_all% |  | Shows the number of existing regions | 
+| %arm_regioncount_free% |  | Shows the number of existing free regions | 
+| %arm_regioncount_sold% |  | Shows the number of regions that are currently sold/rented | 
+| %arm_regioncount_all_<regionkind or regionkindGroup>% |  | Shows the number of existing regions, that be long to a regionkind or regionkindgroup | 
+| %arm_regioncount_free_<regionkind or regionkindGroup>% |  | Shows the number of existing free regions Shows the number of regions that are currently sold/rented | 
+| %arm_regioncount_sold_<regionkind or regionkindGroup>% |  | Shows the number of regions that are currently sold/rented Shows the number of regions that are currently sold/rented | 
