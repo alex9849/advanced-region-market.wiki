@@ -77,3 +77,27 @@ You can use the following variables in your messages. They will be replaced if t
 | %currency% | The servers currency | 
 
 # Placeholder-API
+
+AdvancedRegionMarket doesn't support placeholders from other plugins, but it provides own placeholders.
+The PlaceholderAPI-Expansion can be downloaded [here](https://api.extendedclip.com/expansions/advancedregionmarket/)
+
+| Placeholder | Description |
+|----------|-----------------------|
+| %arm_ownedregions_<playerName>% | Shows all regions owned by a player | 
+| %arm_ownedregions% | Shows all regions owned by the current player | 
+| %arm_memberregions_<playerName>% | Shows all regions where <player> is a member | 
+| %arm_memberregions% | Shows all regions where the current player is a member | 
+| %arm_accessregions_<playerName>% | Shows all regions where <player> is a member or a owner | 
+| %arm_accessregions% | Shows all regions where the current player is a member or a owner | 
+| %arm_limit_max_<regionKind or total>% | Shows the maximum number of region the current player can own of a specific regionkind | 
+| %arm_limit_used_<regionKind or total>% | | 
+| %arm_regioncount_all% | | 
+| %arm_regioncount_free% | | 
+| %arm_regioncount_sold% | | 
+| %arm_regioncount_all_<regionkind or regionkindGroup>% | | 
+| %arm_regioncount_free_<regionkind or regionkindGroup>% | | 
+| %arm_regioncount_sold_<regionkind or regionkindGroup>% | | 
+| %arm_regionid% | | 
+| %arm_regionplaceholder_<regionworld>_<regionId>_<internal region placeholder>% | | 
+| %arm_regionplaceholder_<regionId>_<internal region placeholder>% | | 
+| %arm_regionplaceholder_<internal region placeholder>% | | 
