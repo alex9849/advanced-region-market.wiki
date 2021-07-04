@@ -1,7 +1,7 @@
 The message.yml can be used to customize the messages of the plugin. 
 
 ***
-**Variables**
+**Region-Variables**
 
 You can use the following variables in your messages. They will be replaced if there is information for them:  
 **Region-Variables (for all regions):**  
