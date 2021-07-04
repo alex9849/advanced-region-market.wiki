@@ -4,7 +4,7 @@ The message.yml can be used to customize the messages of the plugin.
 # Region-Placeholders (plugin internal)
 
 You can use the following variables in your messages. They will be replaced if there is information for them:  
-## Region-Variables (for all regions):  
+### Region-Variables (for all regions):  
 
 | Variable | Will be replaced with |
 |----------|-----------------------|
@@ -40,7 +40,7 @@ You can use the following variables in your messages. They will be replaced if t
 | %isuserrestorable% | "Yes" if the owner of a region is allowed to restore it, "No" if not | 
 | %isautorestore% | Yes if the region has autorestore enabled, false if not | 
 
-**Region-Variables (only Rent- and Contract-Regions):**  
+### Region-Placeholders (only Rent- and Contract-Regions):**  
 
 | Variable | Will be replaced with |
 |----------|-----------------------|
@@ -54,21 +54,21 @@ You can use the following variables in your messages. They will be replaced if t
 | %extendtime-short% | The amount of the, that the region gets extended. Formatted as a short countdown like '2d:5h:51m:10s'. | 
 | %extendtime-writtenout% | The amount of the, that the region gets extended. Formatted as a text. Example: '1 day, 5 hours and 10 minutes' | 
 
-## RentRegion-Placeholders(only Rent-Regions): 
+### RentRegion-Placeholders (only Rent-Regions): 
 
 | Variable | Will be replaced with |
 |----------|-----------------------|
 | %maxextendtime-short% | The maximum amount of time the region can be paid in advance. Formatted as a short countdown like '2d:5h:51m:10s'. | 
 | %maxextendtime-writtenout% | The maximum amount of time the region can be paid in advance. Formatted as a text. Example: '1 day, 5 hours and 10 minutes' | 
 
-## ContractRegion-Placeholders:
+### ContractRegion-Placeholders:
 
 | Variable | Will be replaced with |
 |----------|-----------------------|
 |%status% | 'terminated' if terminated 'active' if not |
 |%isterminated% | 'yes' if it is terminated 'no' if not |
 
-## Regionkind-Placeholders
+### Regionkind-Placeholders
 
 | Variable | Will be replaced with |
 |----------|-----------------------|
@@ -76,4 +76,4 @@ You can use the following variables in your messages. They will be replaced if t
 | %regionkind% | The internal name of the regionkind | 
 | %currency% | The servers currency | 
 
-### Placeholder-API
+# Placeholder-API
