@@ -14,11 +14,11 @@ You can use the following variables in your messages. They will be replaced if t
 | %dimensions% | The size of the region in this format: xSizeXy-SizeXz-Size | 
 | %priceperm2% | The price of one square meter of this region | 
 | %priceperm3% | The price of one cubic meter of this region | 
-| %userrestorecooldown-date% | The remaining time till the owner can reset his region again. Formatted as a date. Example: 21.10.2019 18:30 | 
-| %userrestorecooldown-countdown-short% | The remaining time till the owner can reset his region again. Formatted as a short countdown. Example: '2d:5h:51m:10s'. | 
-| %userrestorecooldown-countdown-short-cutted% | The remaining time till the owner can reset his region again. Formatted like a short countdown, but cut after the first non zero value. Example: '2d.' (Instead of'2d:4h:3m:23s') | 
-| %userrestorecooldown-countdown-writtenout% | The remaining time till the owner can reset his region again. Formatted as a text. Example: '1 day, 5 hours and 10 minutes' | 
-| %userrestorecooldown-countdown-writtenout-cutted% | The remaining time till the owner can reset his region again. Formatted as a text that got cut after the first non zero value. Example: '1 day'. (Instead of '1 day and 2 hours') | 
+| %userrestorecooldown-date% | The remaining time till the owner can restore his region again. Formatted as a date. Example: 21.10.2019 18:30 | 
+| %userrestorecooldown-countdown-short% | The remaining time till the owner can restore his region again. Formatted as a short countdown. Example: '2d:5h:51m:10s'. | 
+| %userrestorecooldown-countdown-short-cutted% | The remaining time till the owner can restore his region again. Formatted like a short countdown, but cut after the first non zero value. Example: '2d.' (Instead of'2d:4h:3m:23s') | 
+| %userrestorecooldown-countdown-writtenout% | The remaining time till the owner can restore his region again. Formatted as a text. Example: '1 day, 5 hours and 10 minutes' | 
+| %userrestorecooldown-countdown-writtenout-cutted% | The remaining time till the owner can restore his region again. Formatted as a text that got cut after the first non zero value. Example: '1 day'. (Instead of '1 day and 2 hours') | 
 | %inactivityresetin-date% | The remaining time till the region gets reset, because of inactivity of the owner. Formatted as a short countdown. Example: '2d:5h:51m:10s'. | 
 | %inactivityresetin-countdown-short% | The remaining time till the region gets reset, because of inactivity of the owner. Formatted as a short countdown like '2d:5h:51m:10s'. | 
 | %inactivityresetin-countdown-short-cutted% | The remaining time till the region gets reset, because of inactivity of the owner. Formatted like a short countdown, but cut after the first non zero value. Example: '2d.' (Instead of'2d:4h:3m:23s') | 
