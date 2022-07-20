@@ -83,11 +83,7 @@ Regions that have inactivityExpiration enabled will be reset if the owner of the
           shop: 2
         regionkindgroups: {}
 Limits can be assigned to players by giving them the permission `arm.limit.LIMITGROUP` you can set limits by writing a regionkind and the limit behind it. Not existing regionkinds will be ignored. If you want to limit regions without a regionkind use 'Default'. If you want to limit the total amount of regions a player can own write total. With '-1' you can set the limit to unlimited. If a player belongs to more than one limit-group, ARM will merge his groups and give the player the best limits out of all the groups he belongs to. By default, all player have no limit. The permission `arm.admin.bypasslimit` will remove all limitations a player could have.
-
-***
-**RegionKinds**  
-This small configurationsection only contains one option.  
-`activateRegionKindPermissions`: If `true` your players need the permission `arm.buykind.REGIONKIND` to buy regions with that regionkind. 
+ 
 
 ***
 **PriceFormatting**  
