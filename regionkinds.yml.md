@@ -49,4 +49,4 @@ The default regionkind is the regionkind every region gets if it has no regionki
       DisplayInLimits: true
       DisplayInGUI: false
       PaypackPercentage: 0
-The subregion regionkind is the regionkind that will be used for subregions. Subregions will always get that regionkind. It can't be changed. If you set `activateRegionKindPermissions` to `true` your players are goint to need the permission `arm.buykind.subregion` to buy these regions!
+The subregion regionkind is the regionkind that will be used for subregions. Subregions will always get that regionkind. It can't be changed.
