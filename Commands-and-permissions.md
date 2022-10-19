@@ -587,7 +587,7 @@ Permission(s):
 **/arm setentitylimit [REGION] [ENTITYLIMITGROUP]**  
 **/arm setentitylimit rk:[REGIONKIND] [ENTITYLIMITGROUP]**
 
-Buys an extra entity for a specific region
+Sets a entitylimit-group to a specific region or regionkind.
 
 Permission(s):
 * `arm.admin.setentitylimit`
