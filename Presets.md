@@ -33,6 +33,14 @@ Permission(s):
 * `arm.admin.preset.save`
 
 ***
+**/arm [PRESET] update[NAME]**
+
+Saves the current preset and overwrites the preset under the given name.
+
+Permission(s):
+* `arm.admin.preset.update`
+
+***
 **/arm [PRESET] load [NAME]**
 
 Loads a specific preset
