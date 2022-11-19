@@ -13,6 +13,13 @@ Depending on which preset-type you've created you can change the following optio
 
 ***
 
+## Videos
+
+https://youtu.be/170OeKMEMYk
+https://youtu.be/Ei_R_Iy3Cng
+
+***
+
 ## Commands:
 
 Replace **[PRESET]** with **sellpreset** (for sellregions), **rentpreset** (for rentregions), **contractpreset** (for contractregions)
