@@ -12,9 +12,13 @@ Now add the Regionkinds `small-shop` and `large-shop` to the RegionkindGroup `sh
 
 It would now be possible for players to use the regionfinder to search for a small-shop region or a stater-plot. It would be possible to give out free starter-regions and limit the players to only own a single one of these regions. It would also be possible to limit the number or regions a player is allowed to own based on a RegionKindGroup. One could for example say that players are only allowed to own three city-plots. But they can decide how to spread their limits on the regionkinds `starter-plot`, `regular-plot` and `skyscraper-plot`.  
 
+In theory it would also be possible to assign multiple RegionkindGroups to a single RegionKind, which would allow even more complex limit scenarios.  
+When printing the info of a region using `/arm info <regionId>`, the RegionKind and the corresponding RegionKindGroups are shown to the user:  
+<img src="https://puu.sh/JM3lH/072ea52afd.png" width="600" />  
+
 This article only covers how to setup RegionKind and RegionKindGroups. To lean more about configuring limit click here: https://github.com/alex9849/advanced-region-market/wiki/Limits
 
-## RegionKind commands
+## Regionkind commands
 
 **Creating a Regionkind:**  
 Command: `/arm regionkind create <regionKind>`  
@@ -76,3 +80,37 @@ Command: `/arm regionkind addloreline <regionKind> <NewLoreLine>`
 **Remove a lore line from the RegionKind**  
 When opening the regionfinder a small text is being shown when hovering over the item of the RegionKind. To remove a line from that text, use the following command:  
 Command: `/arm regionkind removeloreline <regionKind> <lineNumber>`  
+
+***
+
+
+## RegionkindGroup commands
+Command: `/arm regionkindgroup create <regionkindGroup>`  
+
+***
+
+Command: `/arm regionkindgroup delete <regionkindGroup>`  
+
+***
+
+Command: `/arm regionkindgroup info <regionkindGroup>`  
+
+***
+
+Command: `/arm regionkindgroup list`  
+
+***
+
+Command: `/arm regionkindgroup addregionkind <regionkindGroup> <regionKind>`  
+
+***
+
+Command: `/arm regionkindgroup removeregionkind <regionkindGroup> <regionKind>`  
+
+***
+
+Command: `/arm regionkindgroup setdisplayinlimits <regionkindGroup> (true/false)`  
+
+***
+
+Command: `/arm regionkindgroup setdisplayname <regionkindGroup> <DisplayName>`  
