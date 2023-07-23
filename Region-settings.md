@@ -83,8 +83,6 @@ To change it for all regions that currently belong to a certain regionkind, use 
 **isHotel:**  
 Specifies if the region is a hotel region or not. If the region is a hotel region, the owner is only allowed to break blocks that he has placed by himself. Note that this doesn't disable the usage of TNT or pistons. Please use the corresponding WorldGuard flags to protect the corresponding region against such exploits.  
 
-***
-
 The commands to change this setting are:  
 `/arm sethotel <RegionId> (true/false)`  
 `/arm sethotel rk:<RegionKind> (true/false)`
@@ -103,6 +101,7 @@ Holds the information of then the owner of the region logged in the last time. I
 
 **maxMembers:**    
 Defines how many members the owner can add to the region. `-1` corresponds to unlimited.  
+
 The commands to change this setting are:  
 `/arm setmaxmembers <RegionId> (<number>/unlimited)`  
 `/arm setmaxmembers rk:<RegionKind> (<number>/unlimited)`
@@ -134,38 +133,64 @@ A list with the position of all sell-signs that are connected to the region.
 The Regionkind. The Regionkind is the group that the region belongs to. Players can be limited in the number of regions that they are allowed to own, based on the regionkind a region belongs to. More about regionkinds here: https://github.com/alex9849/advanced-region-market/wiki/Regionkinds  
 And more about limits here: https://github.com/alex9849/advanced-region-market/wiki/Limits
 
-The regionkind can be changed using the following commands:  
+The Regionkind can be changed using the following commands:  
 `/arm setregionkind <RegionId> <RegionKind>`  
 `/arm setregionkind rk:<RegionKind> <RegionKind>`  
 
 ***
 
 **flagGroup:**  
-The FlagGroup a region belongs to. FlagGroups need to be manually enabled in the config.yml. They allow to set flags automatically based on if the region is currently for sale or sold. FlagGroups can also be configured in a way that allows region owners to adjust certain flags by their own. This can be done in the GUI. To more about FlagGroups here: https://github.com/alex9849/advanced-region-market/wiki/FlagGroups
+The FlagGroup a region belongs to. FlagGroups need to be manually enabled in the config.yml. They allow to set flags automatically based on if the region is currently for sale or sold. FlagGroups can also be configured in a way that allows region owners to adjust certain flags by their own. This can be done in the GUI. More about FlagGroups here: https://github.com/alex9849/advanced-region-market/wiki/FlagGroups  
+
+The FlagGroup can be changed using the following commands:  
+`/arm setflaggroup <RegionId> <FlagGroup>`  
+`/arm setflaggroup rk:<RegionKind> <FlagGroup>`  
+_There are more commands about FlagGroups. Read the FlagGroup-article to find out more._
 
 ***
 
 **inactivityReset:**  
+Determines if a region should be reset if the owner hasn't been online for a specific amount of time.  
+
+The commands to change this setting are:  
+`/arm setinactivityreset <RegionId> (true/false)`  
+`/arm setinactivityreset rk:<RegionKind> (true/false)`  
 
 ***
 
 **entityLimitGroup:**  
+EntityLimitGroups allow to limit the number and type of entities that can be spawned on a single region. More about EntityLimitGroups here: https://github.com/alex9849/advanced-region-market/wiki/EntityLimits  
+
+The EntityLimitGroup can be changed using the following commands:  
+`/arm setentitylimit <RegionId> <EntityLimitGroup>`  
+`/arm setentitylimit rk:<RegionKind> <EntityLimitGroup>`  
 
 ***
 
 **autorestore:**  
+This option specifies if a region should be restored if it gets reset for any automatic region. This can be for example that the rent for the region expired, or that the region owner was inactive for a specific time.  
+
+The commands to change this setting are:  
+`/arm setautorestore <RegionId> (true/false)`  
+`/arm setautorestore rk:<RegionKind> (true/false)`  
 
 ***
 
 **userrestorable:**  
+This option specifies if the region owner should be able to restore the region. Even if enabled owners can only restore their region once and have to wait for a cooldown afterwards. Players that should be able to restore their region, also need to have the following permission: `arm.member.restore`  
 
-***
-
-**boughtExtraTotalEntitys and boughtExtraEntitys:**  
+The commands to change this setting are:  
+`/arm setuserrestorable <RegionId> (true/false)`  
+`/arm setuserrestorable rk:<RegionKind> (true/false)`  
 
 ***
 
 **isprotectionofcontinuance:**  
+This option sets a region as under protection of continuance. If server stuff sees a particular beautiful building, they can enable this option on the region. If enabled the region will not be restored after the owner sells back to the server the region or if the region gets reset for some region. The region will also not be put back on sale. This option automatically disables itself, if the region owner restores his region manually.
+
+The commands to change this setting are:  
+`/arm setprotectionofcontinuance <RegionId> (true/false)`  
+`/arm setprotectionofcontinuance rk:<RegionKind> (true/false)`  
 
 ***
 
