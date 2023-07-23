@@ -195,11 +195,34 @@ The commands to change this setting are:
 ***
 
 **extendTime:**  
+Defines the amount of time that a rent-region or a contract-region should be extended for if it gets extended. This option gets set together with the price of the region.
+
+The price can be changed using the following commands:  
+`/arm setprice <RegionId> <autoprice>`  
+`/arm setprice <RegionId> <price>;<extendTime>;<maxExtendTime>`  
+`/arm setprice rk:<RegionKind> <autoprice>`
+`/arm setprice rk:<RegionKind> <price>;<extendTime>;<maxExtendTime>` 
 
 ***
 
 **payedTill:**  
+Contains the information on to which time point a rent-region or contract-region has been payed.
 
 ***
 
 **maxExtendTime:**  
+Defines the maximum amount of time that a rent-region can be payed in advance. This option gets set together with the price of the region.
+
+The price can be changed using the following commands:  
+`/arm setprice <RegionId> <autoprice>`  
+`/arm setprice <RegionId> <price>;<extendTime>;<maxExtendTime>`  
+`/arm setprice rk:<RegionKind> <autoprice>`
+`/arm setprice rk:<RegionKind> <price>;<extendTime>;<maxExtendTime>` 
+
+***
+
+**terminated:**  
+Is set to `true` if a contract region has been terminated by the owner and should be reset after it expires. `false` otherwise.  
+
+The commands to change this setting are:  
+`/arm terminate <RegionId> (true/false)`  
