@@ -54,21 +54,24 @@ The `regions.yml` is built hierarchically. These are the different levels:
 It is very easy to make a mistake while editing the `regions.yml` manually. Because of that it is not recommended to edit this file using a text editor. Instead one should always use in-game commands to alter any region-settings.
 
 ### Region options:
-**regiontype**  
+**regiontype:**  
 Defines the sell-type of a region. This can't be changed after the region has been created. Possible options are: `sellregion`, `rentregion` and `contractregion`.  
 
 
-**sold**  
+**sold:**  
 Specifies if the region is currently sold to a player.
 
-**paybackPercentage**  
+**paybackPercentage:**  
 Defines the percentage of in-game money that the player gets back if he manually unsells his region back to the server.  
 A player can unsell his region back to the server using the corresponding button in `/arm gui` within the management page of his region, or by using the command `/arm sellback <regionId>`.  
 * For sell-regions the amount of money a player gets back is the payback percentage applied to the buying price of the region.
 * For contract- and rent-region it is per percentage applied to the buying price of the remaining time left on the region.
 
-To change the payback percentage of a single region, use the following command: `arm setpaybackpercentage <RegionId> <percentage>`.  
-To change it for all regions that currently belong to a certain regionkind, use the following command: `arm setpaybackpercentage rk:<RegionKind>. <percentage>`
+To change the payback percentage of a single region, use the following command:  
+`arm setpaybackpercentage <RegionId> <percentage>`
+
+To change it for all regions that currently belong to a certain regionkind, use the following command:  
+`arm setpaybackpercentage rk:<RegionKind> <percentage>`
 
 **isHotel**  
 **lastreset**  
