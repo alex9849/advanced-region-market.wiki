@@ -4,6 +4,7 @@
 
 
 ### Setup
+- [**Installation**](https://github.com/alex9849/advanced-region-market/wiki/Installation)
 ### How it works
 - [**Video tutorials**](https://github.com/alex9849/advanced-region-market/wiki/Video-Tutorials) - Watch and learn with Major Graft.
 ### Reference
