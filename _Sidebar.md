@@ -11,7 +11,7 @@
 - [**Region settings**](https://github.com/alex9849/advanced-region-market/wiki/Region-settings)
 - [**Presets**](https://github.com/alex9849/advanced-region-market/wiki/Presets) - Define region settings before creating a region.
 - [**Autoprices**](https://github.com/alex9849/advanced-region-market/wiki/Autoprices) - Calculate the price of a region automatically.
-- [**Regionkinds**](https://github.com/alex9849/advanced-region-market/wiki/Regionkinds) - Assign your regions to groups and give them a purpose.
+- [**Regionkinds**](https://github.com/alex9849/advanced-region-market/wiki/Regionkinds-&-RegionkindGroups) - Regionkinds and RegionkindGroups can be assigned to your regions to group them together and bring them into a context.
 - [**Limits**](https://github.com/alex9849/advanced-region-market/wiki/Limits) - Limit the number of regions a player can buy.
 - [**Inactivity reset**](https://github.com/alex9849/advanced-region-market/wiki/Inactivity-reset) - Automatically reset a region because of inactivity.
 - [**FlagGroups**](https://github.com/alex9849/advanced-region-market/wiki/FlagGroups) - Assign certain flags to a region depending on its state.
