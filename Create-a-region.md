@@ -14,11 +14,10 @@ The fastest way to create some regions that should have the same settings is to 
 7. Deactivate Sign-Linking-Mode with /arm signlinkmode disable
 ***
 
-## Sell-Signs
-Sell signs are used to sell a region permanently.
+## Sellregion
+Sell a region as a sellregion to sell the region permanently.
 
-That's how you create them:
-
+### That's how you create them:
 ![https://puu.sh/Bxz1Y/7dc3fe48e6.png](https://puu.sh/Bxz1Y/7dc3fe48e6.png)
 1. Create a region with WorldGuard
 2. _(Optional!)_ Load a sellpreset or create one [*click*](https://github.com/alex9849/advanced-region-market/wiki/Presets).
@@ -32,11 +31,10 @@ That's how you create them:
 
 ***
 
-## Rent-Signs
-Rent signs are used to rent a region (prepaid)
+## Rentregion
+Sell a region as a rentregion to rent it to a player. (prepaid)
 
-That's how you create them:
-
+### That's how you create them:
 ![https://puu.sh/AW9lj/30d7ade716.png](https://puu.sh/AW9lj/30d7ade716.png)
 1. Create a region with WorldGuard
 2. _(Optional!)_ Load a rentpreset or create one [*click*](https://github.com/alex9849/advanced-region-market/wiki/Presets).
@@ -53,11 +51,14 @@ That's how you create them:
 
 ***
 
-## Contract-Signs
-Contract signs are used to rent a region (contract). This means these regions will extend automatically until the owner runs out of money or terminates the contract of the region or it gets reset by an admin/owner/autoreset.
+## Contractregion
+Contractregions are used to rent a region temporarily, but with the region automatically extending itself.  
+The region will extend itself automatically until one of the following events occurs:
+* The owner runs out of money and can't pay for the next rent.
+* The owner terminated the contract of the region and the region timer is up.
+* The region gets reset by an admin the owner or because auto inactivity.
 
-That's how you create them:
-
+### That's how you create them:
 ![https://puu.sh/Bxz0F/dbeb00c8c2.png](https://puu.sh/Bxz0F/dbeb00c8c2.png)
 1. Create a region with WorldGuard
 2. _(Optional!)_ Load a contractpreset or create one [*click*](https://github.com/alex9849/advanced-region-market/wiki/Presets).
