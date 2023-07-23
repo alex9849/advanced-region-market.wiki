@@ -1,7 +1,10 @@
-A common requirement of server admins is that they want to limit the number of regions that a player can own at a time. Region-limits can be configured within the `config.yml` at the `Limits`-section.
+A common requirement of server admins is that they want to limit the number of regions that a player can own at a time. Region-limits can be configured within the `config.yml` at the `Limits`-section.  
+Before reading this article it is highly recommended to read the article about RegionKinds and RegionKindGroups here: https://github.com/alex9849/advanced-region-market/wiki/Regionkinds-&-RegionkindGroups  
+
+The following configuration snipped contains 3 limit-groups named `newbie-group`, `member-group` and `vip-group`:
 
     Limits:
-      examplegroup1:
+      newbie-group:
         total: 1
         regionkinds:
           Default: -1
@@ -12,7 +15,7 @@ A common requirement of server admins is that they want to limit the number of r
           shop: 1
         regionkindgroups:
           citybuild-plot: 4
-      examplegroup2:
+      member-group:
         total: 10
         regionkinds:
           Default: -1
@@ -22,7 +25,7 @@ A common requirement of server admins is that they want to limit the number of r
           large: 1
           shop: 1
         regionkindgroups: {}
-      examplegroup3:
+      vip-group:
         total: -1
         regionkinds:
           Default: -1
