@@ -1,10 +1,12 @@
 ## AdvancedRegionMarket
 - [**Home**](https://github.com/alex9849/advanced-region-market/wiki)
-- [**Video tutorials**]()
-- [**AdvancedRegionMarket API**](https://github.com/alex9849/advanced-region-market/wiki/API)
-- [**Discord**](https://discord.gg/v3HsVrf)
+- [**AdvancedRegionMarket API**](https://github.com/alex9849/advanced-region-market/wiki/API) - Guide for plugin developers.
+
 
 ### Setup
+### How it works
+- [**Video tutorials**]() - Watch and learn with Major Graft.
 ### Reference
 ### Support
+- [**Discord**](https://discord.gg/v3HsVrf) - Get involved with other AdvancedRegionMarket Admins, Plugin Developers, Testers. Support, General Discussion welcome.
 ### Sponsoring/Donations
