@@ -5,7 +5,7 @@
 
 ### Setup
 ### How it works
-- [**Video tutorials**]() - Watch and learn with Major Graft.
+- [**Video tutorials**](https://github.com/alex9849/advanced-region-market/wiki/Video-Tutorials) - Watch and learn with Major Graft.
 ### Reference
 ### Support
 - [**Discord**](https://discord.gg/v3HsVrf) - Get involved with other AdvancedRegionMarket Admins, Plugin Developers, Testers. Support, General Discussion welcome.
