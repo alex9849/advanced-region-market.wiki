@@ -73,10 +73,10 @@ A player can unsell his region back to the server using the corresponding button
 * For contract- and rent-region it is per percentage applied to the buying price of the remaining time left on the region.
 
 To change the payback percentage of a single region, use the following command:  
-`arm setpaybackpercentage <RegionId> <percentage>`
+`/arm setpaybackpercentage <RegionId> <percentage>`
 
 To change it for all regions that currently belong to a certain regionkind, use the following command:  
-`arm setpaybackpercentage rk:<RegionKind> <percentage>`
+`/arm setpaybackpercentage rk:<RegionKind> <percentage>`
 
 ***
 
@@ -86,8 +86,8 @@ Specifies if the region is a hotel region or not. If the region is a hotel regio
 ***
 
 The commands to change this setting are:  
-`arm sethotel <RegionId> (true/false)`  
-`arm sethotel rk:<RegionKind> (true/false)`
+`/arm sethotel <RegionId> (true/false)`  
+`/arm sethotel rk:<RegionKind> (true/false)`
 
 ***
 
@@ -102,22 +102,46 @@ Holds the information of then the owner of the region logged in the last time. I
 ***
 
 **maxMembers:**    
+Defines how many members the owner can add to the region. `-1` corresponds to unlimited.  
+The commands to change this setting are:  
+`/arm setmaxmembers <RegionId> (<number>/unlimited)`  
+`/arm setmaxmembers rk:<RegionKind> (<number>/unlimited)`
+
 
 ***
 
 **price:**  
+The price of the region. Is always a numeric value. For sell-regions this value is the one-time-payment-price. For rent- and contract-regions this is the price per extend period.
+The price can be changed using the following commands:  
+`/arm setprice <RegionId> <autoprice>`  
+`/arm setprice <RegionId> <price>;<extendTime>;<maxExtendTime>`  
+`/arm setprice rk:<RegionKind> <autoprice>`
+`/arm setprice rk:<RegionKind> <price>;<extendTime>;<maxExtendTime>`  
+
+_`extendTime` and `maxExtentTime` are always needed even if the corresponding region doesn't has a sell-type that needs that information. The values of `extendTime` and `maxExtentTime` will be ignored if not needed._  
+
+`extendTime` and `maxExtentTime` are time-values. To define the time-unit use "s" for seconds, "m" for minutes, "h" for hours and "d" for days. For example: "5d" would mean 5 days.
+
 
 ***
 
 **signs:**  
+A list with the position of all sell-signs that are connected to the region.  
 
 ***
 
 **kind:**  
+The Regionkind. The Regionkind is the group that the region belongs to. Players can be limited in the number of regions that they are allowed to own, based on the regionkind a region belongs to. More about regionkinds here: https://github.com/alex9849/advanced-region-market/wiki/Regionkinds  
+And more about limits here: https://github.com/alex9849/advanced-region-market/wiki/Limits
+
+The regionkind can be changed using the following commands:  
+`/arm setregionkind <RegionId> <RegionKind>`  
+`/arm setregionkind rk:<RegionKind> <RegionKind>`  
 
 ***
 
 **flagGroup:**  
+The FlagGroup a region belongs to. FlagGroups need to be manually enabled in the config.yml. They allow to set flags automatically based on if the region is currently for sale or sold. FlagGroups can also be configured in a way that allows region owners to adjust certain flags by their own. This can be done in the GUI. To more about FlagGroups here: https://github.com/alex9849/advanced-region-market/wiki/FlagGroups
 
 ***
 
