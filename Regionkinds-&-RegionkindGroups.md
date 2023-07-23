@@ -21,7 +21,7 @@ Command: `/arm regionkind create <regionKind>`
 
 ***
 
-**Set a region to belong to a certain RegionKind**
+**Set a region to belong to a certain RegionKind**  
 Command: `/arm setregionkind <regionId> <regionKind>`  
 
 ***
