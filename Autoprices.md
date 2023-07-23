@@ -1,4 +1,4 @@
-If a region gets added to arm the 4th line of the sell-sign usually contains the price of the region. This line can also contain an autoprice. Autoprices automatically calculate the price for a region depending on their configuration. Autoprices can also be changed at a later point in time. All regions that use the autoprice will immediately have the new price after reloading the plugin. The following is an example configuration, that contains 3 autoprices named `example1`, `example2` and `example3`:
+If a region gets added to arm the 4th line of the sell-sign usually contains the price of the region. This line can also contain an autoprice. Autoprices automatically calculate the price for a region depending on their configuration. Autoprices can also be changed at a later point in time. All regions that use the autoprice will immediately have the new price after reloading the plugin. Autoprices can be configured within the `config.yml`. The following is an example configuration, that contains 3 autoprices named `example1`, `example2` and `example3`:
 
 
     AutoPrice:
