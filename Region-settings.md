@@ -130,7 +130,7 @@ A list with the position of all sell-signs that are connected to the region.
 ***
 
 **kind:**  
-The Regionkind. The Regionkind is the group that the region belongs to. Players can be limited in the number of regions that they are allowed to own, based on the regionkind a region belongs to. More about regionkinds here: https://github.com/alex9849/advanced-region-market/wiki/Regionkinds  
+The Regionkind. The Regionkind is the group that the region belongs to. Players can be limited in the number of regions that they are allowed to own, based on the regionkind a region belongs to. More about regionkinds here: https://github.com/alex9849/advanced-region-market/wiki/Regionkinds-&-RegionkindGroups  
 And more about limits here: https://github.com/alex9849/advanced-region-market/wiki/Limits
 
 The Regionkind can be changed using the following commands:  
