@@ -44,3 +44,46 @@ Regions:
 In the following we will go through each parameter and explain what he does and which commands can be used to alter it.
 
 ## Paramters
+
+### Configuration sections:
+The `regions.yml` is built hierarchically. These are the different levels:
+* **Root:** This is the root level of the configuration. It is always named `Regions` and holds the configuration sections for all worlds.
+* **Worlds:** At this level you have one configuration section per world. Each section is always names after the world that contains the corresponding WorldGuard-/ARM-regions
+* **Regions:** The 3rd level holds one configuration section per region. The configuration section of each region always has the same name as the region in WorldGuard.
+* **Region options:** The 4th level is the most interesting level. It holds the information for each region with the whole configuration of it. This includes all directly configurable parameters, but also information like the position of sell-signs or the time of the last login of the region owner.  
+It is very easy to make a mistake while editing the `regions.yml` manually. Because of that it is not recommended to edit this file using a text editor. Instead one should always use in-game commands to alter any region-settings.
+
+### Region options:
+**regiontype**  
+Defines the sell-type of a region. This can't be changed after the region has been created. Possible options are: `sellregion`, `rentregion` and `contractregion`.  
+
+
+**sold**  
+Specifies if the region is currently sold to a player.
+
+**paybackPercentage**  
+Defines the percentage of in-game money that the player gets back if he manually unsells his region back to the server.  
+A player can unsell his region back to the server using the corresponding button in `/arm gui` within the management page of his region, or by using the command `/arm sellback <regionId>`.  
+* For sell-regions the amount of money a player gets back is the payback percentage applied to the buying price of the region.
+* For contract- and rent-region it is per percentage applied to the buying price of the remaining time left on the region.
+
+To change the payback percentage of a single region, use the following command: `arm setpaybackpercentage <RegionId> <percentage>`.  
+To change it for all regions that currently belong to a certain regionkind, use the following command: `arm setpaybackpercentage rk:<RegionKind>. <percentage>`
+
+**isHotel**  
+**lastreset**  
+**lastLogin**  
+**maxMembers**  
+**price**  
+**signs**  
+**kind**  
+**flagGroup**  
+**inactivityReset**  
+**entityLimitGroup**  
+**autorestore**  
+**userrestorable**  
+**boughtExtraTotalEntitys and boughtExtraEntitys**  
+**isprotectionofcontinuance**  
+**extendTime**  
+**payedTill**  
+**maxExtendTime**  
