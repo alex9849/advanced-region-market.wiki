@@ -17,7 +17,12 @@ This article only covers how to setup RegionKind and RegionKindGroups. To lean m
 ## RegionKind commands
 
 **Creating a Regionkind:**  
-Command: `/arm regionkind create <RegionKind Name>`  
+Command: `/arm regionkind create <regionKind>`  
+
+***
+
+**Set a region to belong to a certain RegionKind**
+Command: `/arm setregionkind <regionId> <regionKind>`  
 
 ***
 
@@ -25,9 +30,13 @@ Command: `/arm regionkind create <RegionKind Name>`
 Command: `/arm regionkind list`  
 
 ***
+**Deleting a Regionkind:**  
+Command: `/arm regionkind delete <regionKind>` 
+
+***
 
 **Showing information about a Regionkind:**  
-Command: `/arm regionkind info`  
+Command: `/arm regionkind info <regionKind>`  
 
 Output:  
 <img src="https://puu.sh/JM3di/d36837b23e.png" width="600" />  
@@ -36,21 +45,34 @@ Output:
 
 **Changing the display name of a Regionkind:**  
 Command: `/arm regionkind setdisplayname <RegionKind> <DisplayName>`  
-Changes the displayname of a Regionkind that is shown to the players. This name can also include colors. Commands and configurations will still use the name that the regionkind was created with. 
+Changes the displayname of a Regionkind that is shown to the players. This name can also include colors. Commands and configurations will still use the name that the regionkind was created with.  
 
 ***
 
-Command: `/arm regionkind setdisplayinlimits Default false`  
-Command: `/arm regionkind setdisplayinregionfinder Default false`  
-Command: `/arm regionkind addloreline Default <NewLoreLine>`  
-Command: `/arm regionkind delete Default`  
-Command: `/arm regionkind removeloreline Default 1`  
-Command: `/arm regionkind setitem Default BOW`  
+**Set if the RegionKind should be shown in `/arm limit`:**  
+Command: `/arm regionkind setdisplayinlimits <regionKind> (true/false)`  
 
+***
 
+**Set if the RegionKind should be shown in `/arm regionfinder`:**  
+Command: `/arm regionkind setdisplayinregionfinder <regionKind> (true/false)`  
 
+***
 
+**Set the item for the RegionKind to be shown in the GUI:**  
+Command: `/arm regionkind setitem <regionKind> <item>`  
 
+The `<item>`-parameter should autocomplete when typing in the command:  
 <img src="https://puu.sh/JM3e5/a547aaa9ec.png" width="600" />
 
+***
 
+**Add a new lore line to the RegionKind**  
+When opening the regionfinder a small text is being shown when hovering over the item of the RegionKind. To add a new line to that text, use the following command:  
+Command: `/arm regionkind addloreline <regionKind> <NewLoreLine>`   
+
+***
+
+**Remove a lore line from the RegionKind**  
+When opening the regionfinder a small text is being shown when hovering over the item of the RegionKind. To remove a line from that text, use the following command:  
+Command: `/arm regionkind removeloreline <regionKind> <lineNumber>`  
