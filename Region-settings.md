@@ -53,13 +53,18 @@ The `regions.yml` is built hierarchically. These are the different levels:
 * **Region options:** The 4th level is the most interesting level. It holds the information for each region with the whole configuration of it. This includes all directly configurable parameters, but also information like the position of sell-signs or the time of the last login of the region owner.  
 It is very easy to make a mistake while editing the `regions.yml` manually. Because of that it is not recommended to edit this file using a text editor. Instead one should always use in-game commands to alter any region-settings.
 
+***
+
 ### Region options:
 **regiontype:**  
 Defines the sell-type of a region. This can't be changed after the region has been created. Possible options are: `sellregion`, `rentregion` and `contractregion`.  
 
+***
 
 **sold:**  
 Specifies if the region is currently sold to a player.
+
+***
 
 **paybackPercentage:**  
 Defines the percentage of in-game money that the player gets back if he manually unsells his region back to the server.  
@@ -73,20 +78,79 @@ To change the payback percentage of a single region, use the following command:
 To change it for all regions that currently belong to a certain regionkind, use the following command:  
 `arm setpaybackpercentage rk:<RegionKind> <percentage>`
 
-**isHotel**  
-**lastreset**  
-**lastLogin**  
-**maxMembers**  
-**price**  
-**signs**  
-**kind**  
-**flagGroup**  
-**inactivityReset**  
-**entityLimitGroup**  
-**autorestore**  
-**userrestorable**  
-**boughtExtraTotalEntitys and boughtExtraEntitys**  
-**isprotectionofcontinuance**  
-**extendTime**  
-**payedTill**  
-**maxExtendTime**  
+***
+
+**isHotel:**  
+Specifies if the region is a hotel region or not. If the region is a hotel region, the owner is only allowed to break blocks that he has placed by himself. Note that this doesn't disable the usage of TNT or pistons. Please use the corresponding WorldGuard flags to protect the corresponding region against such exploits.  
+
+***
+
+The commands to change this setting are:  
+`arm sethotel <RegionId> (true/false)`  
+`arm sethotel rk:<RegionKind> (true/false)`
+
+***
+
+**lastreset:**  
+Holds the information of when owner of the region restored it the last time. Players can (if they have the needed permissions) restore their own regions. To prevent players from using this to cheat themself items or to cause lags, this action has a cooldown. To cooldown can be configured in the section `Other.userResetCooldown` in your `config.yml`
+
+***
+
+**lastLogin:**  
+Holds the information of then the owner of the region logged in the last time. If enabled ARM can automatically restore regions owned by players that weren't online for a specific amount of time. More on that here: https://github.com/alex9849/advanced-region-market/wiki/Inactivity-reset
+
+***
+
+**maxMembers:**    
+
+***
+
+**price:**  
+
+***
+
+**signs:**  
+
+***
+
+**kind:**  
+
+***
+
+**flagGroup:**  
+
+***
+
+**inactivityReset:**  
+
+***
+
+**entityLimitGroup:**  
+
+***
+
+**autorestore:**  
+
+***
+
+**userrestorable:**  
+
+***
+
+**boughtExtraTotalEntitys and boughtExtraEntitys:**  
+
+***
+
+**isprotectionofcontinuance:**  
+
+***
+
+**extendTime:**  
+
+***
+
+**payedTill:**  
+
+***
+
+**maxExtendTime:**  
