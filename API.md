@@ -34,21 +34,21 @@ Change the version field to the version that you want to use. You can use every 
 **API**  
 You can program your own plugins that make use of AdvancedRegionMarket by using its API.
 There are some events that can be used:
-*  AddRegionEvent *(Is called if a new region gets added to ARM)*
-*  BuyRegionEvent *(Is called if a region gets bought)*
-*  ExtendRegionEvent *(Is called if a rentregion or contractregion gets extended)*
-*  RemoveRegionEvent *(Is called if a region gets removed from ARM)*
-*  ResetBlocksEvent *(Is called if a region gets resetted)*
-*  UnsellRegionEvent *(Is called if a region gets unsold)*
-*  UpdateRegionEvent *(Is called if a region gets maked as unsaved)*  
+*  **AddRegionEvent:** Is called if a new region gets added to ARM.
+*  **PreBuyEvent:** Is called if a region is about to get bought.
+*  **PreExtendEvent:** Is called if a rentregion or contractregion gets extended.
+*  **RemoveRegionEvent:** Is called if a region gets removed from ARM.
+*  **RestoreRegionEvent:** Is called if a region gets restored. Not that restoration and reset is not the same. Region restore means, that everything that has been built on a region gets rolled back into its initial state. Reset means that is also gets unsold.
+*  **UnsellRegionEvent:** Is called if a region gets unsold. Not that this doesn't necessarily implies a region restore.
+*  **UpdateRegionEvent:** Is called if a some property of a region has been altered and the region gets maked as unsaved.
 All events are cancelable.
 
 Examples:  
 Get all regions that contain a specitic location:  
-`AdvancedRegionMarket.getRegionManger().getRegionsByLocation(Location);`
+`AdvancedRegionMarket.getInstance().getRegionManger().getRegionsByLocation(Location);`
 
 Iterate through all regions:  
-`AdvancedRegionMarket.getRegionManger()`
+`AdvancedRegionMarket.getInstance().getRegionManager()`
 
 Get all rentregions:  
-`AdvancedRegionMarket.getRegionManger().getRegionsBySelltype(SellType.RENT);`
+`AdvancedRegionMarket.getInstance().getRegionManger().getRegionsBySelltype(SellType.RENT);`
