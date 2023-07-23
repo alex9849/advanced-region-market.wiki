@@ -85,32 +85,41 @@ Command: `/arm regionkind removeloreline <regionKind> <lineNumber>`
 
 
 ## RegionkindGroup commands
+**Creating a RegionkindGroup:**  
 Command: `/arm regionkindgroup create <regionkindGroup>`  
 
 ***
 
+**Deleting a RegionkindGroup:**  
 Command: `/arm regionkindgroup delete <regionkindGroup>`  
 
 ***
 
+**Showing information about a RegionkindGroup:**  
 Command: `/arm regionkindgroup info <regionkindGroup>`  
 
 ***
 
+**List RegionkindGroups:**  
 Command: `/arm regionkindgroup list`  
 
 ***
 
+**Add a Regionkind to a RegionkindGroup:**  
 Command: `/arm regionkindgroup addregionkind <regionkindGroup> <regionKind>`  
 
 ***
 
+**Remove a Regionkind from a RegionkindGroup:**  
 Command: `/arm regionkindgroup removeregionkind <regionkindGroup> <regionKind>`  
 
 ***
 
+**Set if the RegionKindGroup should be shown in `/arm limit`:**  
 Command: `/arm regionkindgroup setdisplayinlimits <regionkindGroup> (true/false)`  
 
 ***
 
+**Changing the display name of a RegionkindGroup:**  
 Command: `/arm regionkindgroup setdisplayname <regionkindGroup> <DisplayName>`  
+Changes the displayname of a Regionkind that is shown to the players. This name can also include colors. Commands and configurations will still use the name that the regionkind was created with.  
