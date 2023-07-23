@@ -1,3 +1,5 @@
+A common requirement of server admins is that they want to limit the number of regions that a player can own at a time. Region-limits can be configured within the `config.yml` at the `Limits`-section.
+
     Limits:
       examplegroup1:
         total: 1
