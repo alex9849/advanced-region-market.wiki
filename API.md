@@ -1,6 +1,6 @@
 **Maven Dependency**  
 
-At first, you have to add Advanced-Region-Market as a dependency to your project. If you use maven you have to add the Advanced-Region-Market repository:  
+At first, you have to add AdvancedRegionMarket as a dependency to your project. If you use maven you have to add the Advanced-Region-Market repository:  
 ```mxml
 <repositories>
         <repository>
@@ -19,7 +19,7 @@ If you want access to snapshot build add this repository:
 </repositories>
 ```  
 
-Afterwards, you have to add Advanced-Region-Market as a dependency to your project:  
+Afterwards, you have to add AdvancedRegionMarket as a dependency to your project:  
 ```mxml
 <dependencies>
     <dependency>
