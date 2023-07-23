@@ -3,24 +3,33 @@
 At first, you have to add Advanced-Region-Market as a dependency to your project. If you use maven you have to add the Advanced-Region-Market repository:  
 ```mxml
 <repositories>
-	<repository>
-	    <id>jitpack.io</id>
-	    <url>https://jitpack.io</url>
-	</repository>
+        <repository>
+            <id>alex9849</id>
+            <url>https://nexus.alex9849.net/repository/maven-releases/</url>
+        </repository>
+</repositories>
+```  
+If you want access to snapshot build add this repository:  
+```mxml
+<repositories>
+        <repository>
+            <id>alex9849-snapshots</id>
+            <url>https://nexus.alex9849.net/repository/maven-snapshots/</url>
+        </repository>
 </repositories>
 ```  
 
 Afterwards, you have to add Advanced-Region-Market as a dependency to your project:  
 ```mxml
 <dependencies>
-	<dependency>
-	    <groupId>com.github.alex9849</groupId>
-	    <artifactId>advanced-region-market</artifactId>
-	    <version>2.1.5</version>
-	</dependency>
+    <dependency>
+        <groupId>net.alex9849.advancedregionmarket</groupId>
+        <artifactId>advancedregionmarket</artifactId>
+        <version>3.5.3</version>
+    </dependency>
 </dependencies>
 ```  
-You can use every released version beginning at 2.1.5
+Change the version field to the version that you want to use. You can use every released version beginning at 3.5.3
   
 **API**  
 You can program your own plugins that make use of AdvancedRegionMarket by using its API.
@@ -36,10 +45,10 @@ All events are cancelable.
 
 Examples:  
 Get all regions that contain a specitic location:  
-`AdvancedRegionMarket.getRegionManger.getRegionsByLocation(Location);`
+`AdvancedRegionMarket.getRegionManger().getRegionsByLocation(Location);`
 
-Get all regions:  
-`AdvancedRegionMarket.getRegionManger.getObjectListCopy();`
+Iterate through all regions:  
+`AdvancedRegionMarket.getRegionManger()`
 
 Get all rentregions:  
-`AdvancedRegionMarket.getRegionManger.getRegionsBySelltype(SellType.RENT);`
+`AdvancedRegionMarket.getRegionManger().getRegionsBySelltype(SellType.RENT);`
