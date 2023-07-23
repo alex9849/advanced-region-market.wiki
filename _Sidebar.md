@@ -7,6 +7,8 @@
 - [**Installation**](https://github.com/alex9849/advanced-region-market/wiki/Installation)
 ### How it works
 - [**Video tutorials**](https://github.com/alex9849/advanced-region-market/wiki/Video-Tutorials) - Watch and learn with Major Graft.
+- [**Create a region**](https://github.com/alex9849/advanced-region-market/wiki/Create-a-region)
+
 ### Reference
 - [**Commands and permissions**](https://github.com/alex9849/advanced-region-market/wiki/Commands-and-permissions) - Look up syntax, descriptions and permissions.
 ### Support
