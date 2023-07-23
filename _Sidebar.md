@@ -20,7 +20,7 @@
 
 ### Reference
 - [**Commands and permissions**](https://github.com/alex9849/advanced-region-market/wiki/Commands-and-permissions) - Look up syntax, descriptions and permissions.
-- [**Placeholders & messages**](https://github.com/alex9849/advanced-region-market/wiki/Placeholders-&-message.yml)
+- [**Placeholders & messages**](https://github.com/alex9849/advanced-region-market/wiki/Placeholders-&-messages)
 ### Support
 - [**Discord**](https://discord.gg/v3HsVrf) - Get involved with other AdvancedRegionMarket Admins, Plugin Developers, Testers. Support, General Discussion welcome.
 ### Sponsoring/Donations
