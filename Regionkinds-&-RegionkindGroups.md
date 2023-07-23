@@ -4,11 +4,11 @@ Regionkinds and RegionkindGroups can be assigned to your regions to group them t
 * Limit the number of regions a player is allowed to own, belonging to a specific Regionkind or RegionkindGroup. (_`/arm limit`_)
 * Find out how many regions of a specific regionkind are currently in use or for sale. (_`/arm regionstats`_)
 
-Imagine the following scenario: There is a server with many regions. Some of them are user-shops. User-shops can large or small. Others are city-plots for the players to build on. These city-plots are further separated into starter-plots, regular-plots, skyscraper-plots and vip-plots. The following configuration would make sense:  
+Imagine the following scenario: There is a server with many regions. Some of them are user-shops. User-shops can be large or small. Others are city-plots for the players to build on. These city-plots are further separated into starter-plots, regular-plots, skyscraper-plots and vip-plots. The following configuration would make sense:  
 
-Create the Regionkinds: `small-shop`, `large-shop`, `starter-plot`, `regular-plot`, `skyscraper-plot` and `vip-plot`.  
+Create the Regionkinds: `small-shop`, `large-shop`, `starter`, `regular`, `skyscraper` and `vip`.  
 Add the RegionkindGroups: `shop`, `city-plot`.  
-Now add the Regionkinds `small-shop` and `large-shop` to the RegionkindGroup `shop` and add the Regionkinds `starter-plot`, `regular-plot` and `skyscraper-plot` to the RegionkindGroup `city-plot`.  
+Now add the Regionkinds `small-shop` and `large-shop` to the RegionkindGroup `shop` and add the Regionkinds `starter`, `regular` and `skyscraper` to the RegionkindGroup `city-plot`. 
 
 It would now be possible for players to use the regionfinder to search for a small-shop region or a stater-plot. It would be possible to give out free starter-regions and limit the players to only own a single one of these regions. It would also be possible to limit the number or regions a player is allowed to own based on a RegionKindGroup. One could for example say that players are only allowed to own three city-plots. But they can decide how to spread their limits on the regionkinds `starter-plot`, `regular-plot` and `skyscraper-plot`.  
 
