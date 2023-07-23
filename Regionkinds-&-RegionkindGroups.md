@@ -26,7 +26,7 @@ Command: `/arm setregionkind <regionId> <regionKind>`
 
 ***
 
-**List regionkinds:**
+**List regionkinds:**  
 Command: `/arm regionkind list`  
 
 ***
