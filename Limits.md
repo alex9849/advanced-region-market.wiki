@@ -107,25 +107,30 @@ We add the permission `arm.limit.member` to our member-group.
 
 Now we can have the following cases:  
 * **A player is part of member:**
-    * The only limit-group that the player has permissions for is the `member`-group. Therefore, only these limits get applied to him.
+    * The only limit-group that the player has permissions for is the `member`-group. Therefore, only these limits get applied to him. These are:
+        * The `total` limit is still unlimited, the group specified `-1` as the total limit.
+        * The `starter`-regionkind limit is set to `1`.
+        * The `vip`-regionkind limit is set to `0`.
+        * The `city-plot`-regionkindgroup limit is set to `3`.
+        * The `shop`-regionkindgroup limit is set to `2`.
 * **A player is part of veteran:**
     * Since we configured our permissions plugin such that veteran inherits all permissions from member, the player is now assigned to the limit-groups `member` and `veteran`. Therefore both get merged together.
-        * The `city-plot`-regionkindgroup limit got raised to `5`, because the veteran-limit specified the limit for that regionkindgroup as `5`, which is higher than the limit that the member-limit specified (`3`).
         * The `total` limit is still unlimited, because both groups have `-1` specified for the total limit.
-        * The `vip`-regionkind limit is `0`, because the member-limit defined that limit, and the verteran-limit didn't specify it.
         * The `starter`-regionkind limit is `1`, because the member-limit defined that limit, and the verteran-limit didn't specify it.
+        * The `vip`-regionkind limit is `0`, because the member-limit defined that limit, and the verteran-limit didn't specify it.
+        * The `city-plot`-regionkindgroup limit got raised to `5`, because the veteran-limit specified the limit for that regionkindgroup as `5`, which is higher than the limit that the member-limit specified (`3`).
         * The `shop`-regionkindgroup limit is `2`, because the member-limit defined that limit, and the verteran-limit didn't specify it.
 * **A player is part of vip and member:**
     * The player is now assigned to the limit-groups `member` and `vip`. Therefore both get merged together.
-        * The `vip`-regionkind limit got raised to `2`, because the vip-limit specified the limit for that regionkindgroup as `2`, which is higher than the limit that the member-limit specified (`0`).
         * The `total` limit is still unlimited, because both groups have `-1` specified for the total limit.
         * The `starter`-regionkind limit is `1`, because the member-limit defined that limit, and the vip-limit didn't specify it.
-        * The `shop`-regionkindgroup limit is `2`, because the member-limit defined that limit, and the vip-limit didn't specify it.
+        * The `vip`-regionkind limit got raised to `2`, because the vip-limit specified the limit for that regionkindgroup as `2`, which is higher than the limit that the member-limit specified (`0`).
         * The `city-plot`-regionkindgroup limit is `3`, because the member-limit defined that limit, and the vip-limit didn't specify it.
+        * The `shop`-regionkindgroup limit is `2`, because the member-limit defined that limit, and the vip-limit didn't specify it.
 * **A player is part of vip and veteran:**
     * The player is now assigned to the limit-groups `member`, `veteran` and `vip`. Therefore all three need to merged together.
         * The `total` limit is still unlimited, because all groups have `-1` specified for the total limit.
-        * The `vip`-regionkind limit got raised to `2`, because the vip-limit specified the limit for that regionkindgroup as `2`, which is higher than the limit that the member-limit specified (`0`). The veteran group didn't specify a limit for that regionkind so that group gets ignored for this regionkind.
         * The `starter`-regionkind limit is `1`, because the member-limit defined that limit, and all other limit-groups didn't specify it.
-        * The `shop`-regionkindgroup limit is `2`, because the member-limit defined that limit, and all other limit-groups didn't specify it.
+        * The `vip`-regionkind limit got raised to `2`, because the vip-limit specified the limit for that regionkindgroup as `2`, which is higher than the limit that the member-limit specified (`0`). The veteran group didn't specify a limit for that regionkind so that group gets ignored for this regionkind.
         * The `city-plot`-regionkindgroup limit got raised to `5`, because the veteran-limit specified the limit for that regionkindgroup as `5`, which is higher than the limit that the member-limit specified (`3`). The vip-limt-group didn't specify a limit for that regionkindgroup so it gets ignored for this regionkindgroup.
+        * The `shop`-regionkindgroup limit is `2`, because the member-limit defined that limit, and all other limit-groups didn't specify it.
