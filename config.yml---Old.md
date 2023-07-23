@@ -156,7 +156,7 @@ Specifies the commands that will be executed if the player clicks the sign the r
       AllowSubRegionUserReset: false
       SubregionBlockReset: false
       SubregionAutoReset: true
-      `deleteSubregionsOnParentRegionUnsell`: false
+      deleteSubregionsOnParentRegionUnsell: false
       deleteSubregionsOnParentRegionBlockReset: false
       allowParentRegionOwnersBuildOnSubregions: true
 `AllowSubRegionUserReset`: If true the blocks on a subregion can be resetted by the owner of the subregion (set to false to prevent cheating)  
