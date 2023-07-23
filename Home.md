@@ -33,9 +33,3 @@ You need to have the following plugins installed on your Server:
 * An economy plugin vault can hook in
 * Worldguard (https://dev.bukkit.org/projects/worldguard)
 * WorldEdit (https://dev.bukkit.org/projects/worldedit)
-
-***
-
-**How to install:**
-
-[Go to article -->](https://github.com/alex9849/advanced-region-market/wiki/config.yml)
