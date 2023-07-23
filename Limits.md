@@ -1,5 +1,5 @@
 A common requirement of server admins is that they want to limit the number of regions that a player can own at a time. Region-limits can be configured within the `config.yml` at the `Limits`-section.  
-Before reading this article it is highly recommended to read the article about RegionKinds and RegionKindGroups here: https://github.com/alex9849/advanced-region-market/wiki/Regionkinds-&-RegionkindGroups  
+**Before reading this article it is highly recommended to read the article about RegionKinds and RegionKindGroups:** https://github.com/alex9849/advanced-region-market/wiki/Regionkinds-&-RegionkindGroups  
 
 The following configuration snippet contains 3 limit-groups named `examplegroup1`, `examplegroup2` and `examplegroup3`:
 
