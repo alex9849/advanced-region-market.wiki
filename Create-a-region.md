@@ -46,8 +46,8 @@ That's how you create them:
 * Line 2: the world of the region. If the region is in the same world it can be let empty
 * Line 3: the name of the region
 * Line 4: PricePerExtend;ExtendTime;MaxExtendTime _(**or an autoprice**)_
-    * _ExtendTime_: The amount of time that the region should be extended per extend. To define the amount of time use "s" for seconds, "m" for minutes, "h" for hours and "d" for days. 
-    * _MaxExtendTime_: The maximum time the region payed in advance. To define the amount of time use "s" for seconds, "m" for minutes, "h" for hours and "d" for days.
+    * **ExtendTime:** The amount of time that the region should be extended per extend. To define the amount of time use "s" for seconds, "m" for minutes, "h" for hours and "d" for days. 
+    * **MaxExtendTime:** The maximum time the region payed in advance. To define the amount of time use "s" for seconds, "m" for minutes, "h" for hours and "d" for days.
     * **Example:** 10;5d;30d This would mean the region costs 10$ per 5 days and the maximum extend time is 30 days)
 5. You are done. Players can buy the region now. You can also further configure your region. The current region-settings can be viewed with `/arm info <regionId>`. If you had a preset loaded while creating the region, the setting of the preset have already been applied.
 
@@ -67,6 +67,6 @@ That's how you create them:
 * Line 2: the world of the region. If the region is in the same world it can be let empty
 * Line 3: the name of the region
 * Line 4: PricePerExtend;ExtendTime _(**or an autoprice**)_
-    * _ExtendTime_: The amount of time that the region should be extended per extend. To define the amount of time use "s" for seconds, "m" for minutes, "h" for hours and "d" for days. 
+    * **ExtendTime:** The amount of time that the region should be extended per extend. To define the amount of time use "s" for seconds, "m" for minutes, "h" for hours and "d" for days. 
     * **Example:** 10;5d This would mean the region costs 10$ per 5 days)
 5. You are done. Players can buy the region now. You can also further configure your region. The current region-settings can be viewed with `/arm info <regionId>`. If you had a preset loaded while creating the region, the setting of the preset have already been applied.
