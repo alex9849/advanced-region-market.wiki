@@ -8,9 +8,19 @@
 ### How it works
 - [**Video tutorials**](https://github.com/alex9849/advanced-region-market/wiki/Video-Tutorials) - Watch and learn with Major Graft.
 - [**Create a region**](https://github.com/alex9849/advanced-region-market/wiki/Create-a-region)
+- [**Region settings**](https://github.com/alex9849/advanced-region-market/wiki/Region-settings)
+- [**Presets**](https://github.com/alex9849/advanced-region-market/wiki/Presets) - Define region settings before creating a region.
+- [**Autoprices**](https://github.com/alex9849/advanced-region-market/wiki/Autoprices) - Calculate the price of a region automatically.
+- [**Regionkinds**](https://github.com/alex9849/advanced-region-market/wiki/Regionkinds) - Assign your regions to groups and give them a purpose.
+- [**Limits**](https://github.com/alex9849/advanced-region-market/wiki/Limits) - Limit the number of regions a player can buy.
+- [**Inactivity reset**](https://github.com/alex9849/advanced-region-market/wiki/Inactivity-reset) - Automatically reset a region because of inactivity.
+- [**FlagGroups**](https://github.com/alex9849/advanced-region-market/wiki/FlagGroups) - Assign certain flags to a region depending on its state.
+- [**Entitylimits**](https://github.com/alex9849/advanced-region-market/wiki/EntityLimits) - Limit the type and number of entities a player is allowed to have on a region.
+
 
 ### Reference
 - [**Commands and permissions**](https://github.com/alex9849/advanced-region-market/wiki/Commands-and-permissions) - Look up syntax, descriptions and permissions.
 ### Support
 - [**Discord**](https://discord.gg/v3HsVrf) - Get involved with other AdvancedRegionMarket Admins, Plugin Developers, Testers. Support, General Discussion welcome.
 ### Sponsoring/Donations
+- [**Sponsor**](https://github.com/sponsors/alex9849) - Sponsor the development of AdvancedRegionMarket
