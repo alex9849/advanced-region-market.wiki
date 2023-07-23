@@ -1,36 +1,28 @@
+![AdvancedRegionMarket](https://puu.sh/DoBpE/1e0db1ed65.png)
+# Hello!
 Welcome to the wiki of AdvancedRegionMarket! Here you will find everything you need to know about ARM. :)
 
-AdvancedRegionMarket allows you to sell and rent WorldGuard-regions. You are able to create sell, rent and contract signs which can be clicked by users to buy the linked regions. Mostly everything is customizable via config.yml or messages.yml.
+AdvancedRegionMarket is a feature-rich and versatile plugin that empowers server owners to put WorldGuard regions up for sale or rent. Gone are the days of manual negotiations and tedious region management. With AdvancedRegionMarket, players can buy, rent, and manage regions effortlessly, transforming the way you interact with your Minecraft world.  
 
-***
 
-**Features:**
-* Create Sell-Signs, which can be clicked by a user in order to buy a region permanently.
-* Create Rent-Signs, which can be clicked to rent a region for a specific time. Click the sign again to extend the rent time. Every Rent-Sign has an option for a maximum rent time. Users can't extend their regions for more than this maximum rent time.
-* Create Contract-Signs, which can be clicked to rent a region. Unlike Rent-Regions Contract-Regions will extend themselves automatically till the owner terminates the contract of the region or runs out of money.
-* Admins can set an "hotel"-option so members and owners of it can only break blocks they placed. (good for hotels)
-* Create regionkinds. Regionkinds can be assigned to regions in order to classify them. Every regionkind has an icon that will be shown in the GUI and a description. Users can also search for a free region with a specific regionkind.
-* ARM has a dynamic GUI which can be accommodated to every servers need. Depending on the permissions of a player, buttons can be hidden or shown. Afterwards ARM will rearrange the items in the GUI. It's also possible to deactivate complete submenus like the Region Manager (Owner/Members) or the regionfinder.
-* Owners can (if they have permission) reset their complete region (with a warning) via GUI and command. Admins can set a cooldown for this in the config.yml.
-* Owners can give their region back to the server (if they have permission) via GUI. The region owners will get a specific percentage of the buying price back (only for sell and rent regions) that can be set in the config.yml.
-* Owners can add and remove members from their regions.
-* Owners can promote members of their region to owners.
-* Admins can set permissions to allow only specific groups to buy specific regionkinds
-* Admins can set an autoprice in the config.yml. ARM can afterwars calculate the price of a sell region by its volume, by its square meters or static
-* ARM can reset regions if the owner of it wasn't online for a specific amount of days.
-* ARM can warn members of a region if the owner wasn't online for a specific amount of days and allow them to assume the region a new owner.
-* Autoreset and takeover can be disabled for every region.
-* ARM can update the last login date that is used for takeover and autoreset with an extra bungeecord plugin.
-* ARM is fully tested and compatible with FastAsyncWorldedit (and of course with normal WorldEdit too) in order to regenerate large regions faster.
-* Admins can define limit-groups and assign them to players. Limit-groups are used to prevent players from buying too many regions.
-* All messages are fully customizable via config
-* Players can (if they have permission) teleport them to a region. ARM will automatically search a save point in the region to teleport the players to it. Admins can also set a point manually
-* Admins can define presets that can be loaded and applied to every region they define. This allows a faster setup of the regions
-* ARM can autocomplete all commands from it. It will only autocomplete commands a player has permission for and only suggest regions or regionkinds or ... he has permission for
-* Admins can see how many regions are available and how many are used by sell-type and regionkind (per command)
-* Members can create, manage and sell a specific amount of subregions, that can be set by the admin
-* Sign-Linking-Mode that allows the create new regions in seconds
-* Mass actions. Admins can change settings for a complete group of regions
+
+## Features:
+* **Region Sale and Rental:** Server staff can designate specific regions as available for purchase or rental. Regions can be sold as buy-, rent- or contractregions. Players can interact with sell-signs connected to these regions to initiate the process.
+  * _Sell-Regions:_ Can be bought by a user who then owns the region permanently.
+  * _Rent-Regions:_ Can be rented by a user for a specific time. Rented regions can be extended up to a maximum period at once.
+  * _Contract-Regions:_ Like rent-regions, but contract-regions will extend themselves automatically till the owner terminates the contract of the region or runs out of money.
+* **Regionkinds:** Regions can be grouped into different regionkinds, which can then be grouped into regionkindgroups. Using this regions can explicitly be designated as for example a shop, a small plot, a medium plot or whatever you like.
+* **Purchase limits:** ARM allows admins to define different limit groups. Limits define how many regions belonging to a certain regionkind or regionkindgroup, or how many regions at all a player is allowed to own.
+* **Player Control and Customization:** Once a player buys or rents a region, they gain access to a range of commands and the in-game GUI. This enables them to customize their region, extend the rent, add members, manage WorldGuard flags and perform other essential actions.
+* **Region Restoration:** Players can revert their regions by their own to the state it was in when purchased, providing peace of mind while experimenting with different builds and designs.
+* **Subregions:** If enabled by the server staff, players can create and sell subregions of their own region to other players.
+* **Region reset:** When the rent of a region expires, the plugin (by default) automatically resets the region into its initial state and puts it back on sale. This can also be done for inactive players. You can also define a grace period in which active members of a region can take over a region of an inactive owner.
+* **Flaggroups**: Automatically set certain flags to a region depending on if its currently on sale or bought. The plugin can be configured in a way that allows region owners to set designated flags by their own through the plugin GUI.
+* **Economy Integration:** AdvancedRegionMarket seamlessly integrates with in-game economies, allowing players to use in-game currencies for transactions.
+* **Dynamic GUI:** Depending on the permissions of a player, buttons in the GUI can be hidden or shown. ARM will rearrange the items in the GUI.
+* **Fully customizable:** All messages can be edited in the messages.yml
+* **And much more...**
+
 
 ***
 
