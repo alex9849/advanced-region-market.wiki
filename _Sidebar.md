@@ -13,7 +13,7 @@
 - [**Autoprices**](https://github.com/alex9849/advanced-region-market/wiki/Autoprices) - Calculate the price of a region automatically.
 - [**Regionkinds**](https://github.com/alex9849/advanced-region-market/wiki/Regionkinds-&-RegionkindGroups) - Regionkinds and RegionkindGroups can be assigned to your regions to group them together and bring them into a context.
 - [**Limits**](https://github.com/alex9849/advanced-region-market/wiki/Limits) - Limit the number of regions a player can buy.
-- [**Inactivity reset**](https://github.com/alex9849/advanced-region-market/wiki/Inactivity-reset) - Automatically reset a region because of inactivity.
+- [**Inactivity reset & Takeover**](https://github.com/alex9849/advanced-region-market/wiki/Inactivity-reset-&-Takeover) - Automatically reset a region because of inactivity or let members of regions with inactive owners become the new owner.
 - [**FlagGroups**](https://github.com/alex9849/advanced-region-market/wiki/FlagGroups) - Assign certain flags to a region depending on its state.
 - [**Entitylimits**](https://github.com/alex9849/advanced-region-market/wiki/EntityLimits) - Limit the type and number of entities a player is allowed to have on a region.
 
