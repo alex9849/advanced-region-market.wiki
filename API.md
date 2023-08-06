@@ -9,7 +9,7 @@ At first, you have to add AdvancedRegionMarket as a dependency to your project. 
         </repository>
 </repositories>
 ```  
-If you want access to snapshot build add this repository:  
+If you want access to snapshot builds add this repository:  
 ```mxml
 <repositories>
         <repository>
