@@ -5,7 +5,7 @@ At first, you have to add AdvancedRegionMarket as a dependency to your project. 
 <repositories>
         <repository>
             <id>alex9849</id>
-            <url>https://nexus.alex9849.net/repository/maven-releases/</url>
+            <url>https://nexus.liggesmeyer.net/repository/maven-releases/</url>
         </repository>
 </repositories>
 ```  
@@ -14,7 +14,7 @@ If you want access to snapshot builds add this repository:
 <repositories>
         <repository>
             <id>alex9849-snapshots</id>
-            <url>https://nexus.alex9849.net/repository/maven-snapshots/</url>
+            <url>https://nexus.liggesmeyer.net/repository/maven-snapshots/</url>
         </repository>
 </repositories>
 ```  
